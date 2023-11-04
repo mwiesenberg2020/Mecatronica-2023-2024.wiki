@@ -10,3 +10,11 @@ Ya tenemos la idea inicial del robot. Mi intención es crear un robot movil que 
 ## Ideando que articulaciones usar
 El robot se moverá en un plano yz y abrirá y cerrará las pinzas. Para el movimiento en el plano me he inspirado en las impresoras 3D. Para el movimiento en z tenemos dos opciones. o utilizar correas o "espirales". he boceteado el siguiente diseño para la opción con espiral y creado un objeto en 3D con freeCAD necesario para unir la tuerca enganchada a la espiral con las barras laterales.
 
+![](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/Captura%20de%20pantalla%202023-11-04%20194922.png)
+
+## Usando inkscape
+En clase hemos aprendido a utilizar la herramienta de inkscape que será útil para realizar dibujos de bocetos, o directamente diseños. Para bocetear prefiero la tablet porque me es mas comoda ya que me recuerda a pintar a mano pero será muy útil en el futuro para diseñar los planos del proyecto final.
+
+## Montando una impresora 3D
+Para el proyecto venía muy bien una impresora 3D y como hacía mucho que quería una esto me ha impulsado a comprármela. Es el modelo neptune 4 pro  de ELEGOO. Hoy he estado montandola y al montarla me he fijado en los mecanismos que utiliza para moverse y me han inspirado mucho asi que he decidido cambiar mi idea anterior para el movimiento de arriba a abajo de forma que en vez de haber un tornillo en el medio habrá dos en los laterales. Voy a crear una pieza de prueba que solo implemente el movimiento de arriba a abajo para probar como va. Para los motores también he pensado utilizar los que tengo de lego mindstorms ev3. 
+
