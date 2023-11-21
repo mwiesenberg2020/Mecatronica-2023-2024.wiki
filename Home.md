@@ -28,3 +28,19 @@ Creé un prototipo que tenía dos roscas a los lados (como la impresora) y otro 
 ![modelo para tuerca M-8](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_movM-8.png)
 
 > modelo para tuerca M-8
+
+Esta pieza es movil. Se engancha a una tuerca M-8 la cual estaenroscada en una rosca central, esta rosca central es movida por el motor. El motor que es de lego mindstorms se junta a la rosca a través de una pieza que une una pieza de lego en forma de cruz (enganchada al robot) y una tuerca(sujeta a la rosca). 
+
+![union motor rosca](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/union_motor_tuerca.png)
+
+> union entre motor y rosca
+
+Por otro lado la pieza movil se desliza por unas barras de 10mm de diametro que se encuentran en los laterales y que están fijas a unas piezas fijas que se ponen arriba y abajo.
+
+![pieza fija](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_fijoM-8.png)
+
+> pieza fija
+
+Esta pieza fija tiene un agujero en el centro para dejar pasar la rosca que actualmente no esta cortada para poder decidir posteriormente su dimensión. 
+En la ferretería no tenían barras asi que use unas perchas para probar el modelo, que al ser de madera no deslizan mucho pero se puede comprobar si funciona el prototipo.
+ 
