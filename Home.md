@@ -10,7 +10,7 @@ Ya tenemos la idea inicial del robot. Mi intención es crear un robot movil que 
 ## Ideando que articulaciones usar
 El robot se moverá en un plano yz y abrirá y cerrará las pinzas. Para el movimiento en el plano me he inspirado en las impresoras 3D. Para el movimiento en z tenemos dos opciones. o utilizar correas o "espirales". he boceteado el siguiente diseño para la opción con espiral y creado un objeto en 3D con freeCAD necesario para unir la tuerca enganchada a la espiral con las barras laterales.
 
-![](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/Captura%20de%20pantalla%202023-11-04%20194922.png)
+![](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/primer_idea_arr_abajo.png)
 
 ## Usando inkscape
 En clase hemos aprendido a utilizar la herramienta de inkscape que será útil para realizar dibujos de bocetos, o directamente diseños. Para bocetear prefiero la tablet porque me es mas comoda ya que me recuerda a pintar a mano pero será muy útil en el futuro para diseñar los planos del proyecto final.
@@ -42,5 +42,18 @@ Por otro lado la pieza movil se desliza por unas barras de 10mm de diametro que 
 > pieza fija
 
 Esta pieza fija tiene un agujero en el centro para dejar pasar la rosca que actualmente no esta cortada para poder decidir posteriormente su dimensión. 
-En la ferretería no tenían barras asi que use unas perchas para probar el modelo, que al ser de madera no deslizan mucho pero se puede comprobar si funciona el prototipo.
+En la ferretería no tenían barras asi que use unas perchas para probar el modelo, que al ser de madera no deslizan mucho pero se puede comprobar si funciona el prototipo (suerte que eran de 10mm d).
+
+![perchas ](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/perchas.jpeg)
  
+> Perchas utilizadas para hacer las barras
+
+![prototipo para movimiento arriba abajo](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_prototipo.jpeg)
+
+> Prototipo para movimiento arriba abajo
+
+![video demostracion prototipo arriba abajo](https://raw.githubusercontent.com/mwiesenberg2020/Mecatronica-2023-2024/main/Wiki-media/arrabajo_video.mp4)
+
+> Video demostracion prototipo arriba abajo
+
+Para que deslize bien la tuerca he puesto grasa por la rosca. Para las barras quiero intentar encajar en los agujeros de la pieza movil una barra hueca de 10mm para que se deslice por una de 9mm. Si no estan las medidas que necesito modificare el modelo. 
