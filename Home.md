@@ -21,4 +21,6 @@ Para el proyecto venía muy bien una impresora 3D y como hacía mucho que querí
 ## Primer prototipo de movimiento arriba-abajo 
 Creé un prototipo que tenía dos roscas a los lados (como la impresora) y otro que tenía una en el medio. Al final nos decantamos por la segunda opción al hablarlo con mi compañero. En principio queria hacer el sistema con tuercas M-10 pero en la ferretería solo tenian M-8 asi que cambié el modelo para tuercas M-8. 
 
-![modelo para tuerca M-10](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/movarriba_abajo_op2.stl)
+![modelo para tuerca M-10](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_movM-10.png)
+
+![modelo para tuerca M-8](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_movM-8.png)
