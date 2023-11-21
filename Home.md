@@ -52,6 +52,6 @@ En la ferretería no tenían barras asi que use unas perchas para probar el mode
 
 > Prototipo para movimiento arriba abajo
 
-[https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_video.mp4](Video demostracion del prototipo)
+[Video demostracion del prototipo](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_video.mp4)
 
 Para que deslize bien la tuerca he puesto grasa por la rosca. Para las barras quiero intentar encajar en los agujeros de la pieza movil una barra hueca de 10mm para que se deslice por una de 9mm. Si no estan las medidas que necesito modificare el modelo. 
