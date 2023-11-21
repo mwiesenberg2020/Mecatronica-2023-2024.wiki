@@ -23,4 +23,8 @@ Creé un prototipo que tenía dos roscas a los lados (como la impresora) y otro 
 
 ![modelo para tuerca M-10](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_movM-10.png)
 
+> modelo para tuerca M-10
+
 ![modelo para tuerca M-8](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/arrabajo_movM-8.png)
+
+> modelo para tuerca M-8
